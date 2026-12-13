@@ -9,7 +9,10 @@ from .store import save_new
 from .notify_email import send_email
 from .notify_telegram import send_tg
 from .config import S
-from .scrapers import apec, wttj, hellowork, freework
+# APEC and WTTJ are disabled: both sites now block automated access
+# (DataDome / CloudFront). Their modules stay in app/scrapers/ until
+# another solution is found.
+from .scrapers import hellowork, freework
 
 log = structlog.get_logger()
 
@@ -35,8 +38,6 @@ async def run_once() -> list[Job]:
     log.info("run_start")
 
     batches = await asyncio.gather(
-        apec.scrape(),
-        wttj.scrape(),
         hellowork.scrape(),
         freework.scrape(),
         return_exceptions=True,
