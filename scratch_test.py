@@ -1,8 +1,8 @@
 import asyncio
-from app.scrapers import apec, wttj, hellowork
+from app.scrapers import apec, wttj, hellowork, freework
 
 async def main():
-    for fn in (apec.scrape, wttj.scrape, hellowork.scrape):
+    for fn in (apec.scrape, wttj.scrape, hellowork.scrape, freework.scrape):
         name = fn.__module__.split('.')[-1]
         print(f"== {name} ==")
         jobs = await fn()

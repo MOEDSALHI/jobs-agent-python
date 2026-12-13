@@ -20,8 +20,12 @@ async def _extract_cards(page: Page) -> list[dict]:
         'a[data-cy="offerTitle"]',
         """els => els.map(a => {
             const li        = a.closest('li');
-            const titleEl   = a.querySelector('h3 p:first-child');
-            const companyEl = a.querySelector('h3 p.typo-s');
+            // Card markup changed from <p> to <span> (late 2026); keep both,
+            // and fall back to the hidden "hide offer" form inputs.
+            const titleEl   = a.querySelector('h3 > span:first-child, h3 p:first-child');
+            const companyEl = a.querySelector('h3 .typo-s');
+            const titleIn   = li?.querySelector('input[name="title"]');
+            const companyIn = li?.querySelector('input[name="company"]');
             const location  = li?.querySelector('[data-cy="localisationCard"]')
                                 ?.textContent?.trim() || '';
             const contract  = li?.querySelector('[data-cy="contractCard"]')
@@ -30,8 +34,8 @@ async def _extract_cards(page: Page) -> list[dict]:
                                 ?.textContent?.trim() || '';
             return {
                 href:    a.href,
-                title:   titleEl?.textContent?.trim()   || '',
-                company: companyEl?.textContent?.trim() || '',
+                title:   titleEl?.textContent?.trim()   || titleIn?.value?.trim()   || '',
+                company: companyEl?.textContent?.trim() || companyIn?.value?.trim() || '',
                 location: location,
                 contract: contract,
                 remote:   remote,

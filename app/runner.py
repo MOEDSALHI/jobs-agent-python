@@ -9,7 +9,7 @@ from .store import save_new
 from .notify_email import send_email
 from .notify_telegram import send_tg
 from .config import S
-from .scrapers import apec, wttj, hellowork
+from .scrapers import apec, wttj, hellowork, freework
 
 log = structlog.get_logger()
 
@@ -38,6 +38,7 @@ async def run_once() -> list[Job]:
         apec.scrape(),
         wttj.scrape(),
         hellowork.scrape(),
+        freework.scrape(),
         return_exceptions=True,
     )
 
