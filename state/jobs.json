@@ -1539,6 +1539,182 @@
       "source": "freework",
       "score": 2.0,
       "created_at": "2026-12-15T12:27:18.434931+00:00"
+    },
+    {
+      "url_hash": "57e764c4f83aa4cfcfacec2724e1a8db44a6e055",
+      "title": "Développeur C# - Python H/F",
+      "company": "Consort Group",
+      "location": "Paris 17e - 75 · CDI · Télétravail partiel",
+      "url": "https://www.hellowork.com/fr-fr/emplois/73551169.html",
+      "posted_at": null,
+      "source": "hellowork",
+      "score": 1.0,
+      "created_at": "2026-12-16T04:28:30.763003+00:00"
+    },
+    {
+      "url_hash": "4412b786731233d0e599818564c25142b4f20a1c",
+      "title": "Lead Developer Fullstack Python - Vuejs H/F",
+      "company": "Externatic",
+      "location": "Boulogne-Billancourt - 92 · CDI · Télétravail partiel",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86327391.html",
+      "posted_at": null,
+      "source": "hellowork",
+      "score": 2.0,
+      "created_at": "2026-12-16T04:28:30.763018+00:00"
+    },
+    {
+      "url_hash": "f7b471fc9b9b9b48de5a05c05da4f82cdd1cc442",
+      "title": "Data Analyst Dataiku",
+      "company": "VISIAN",
+      "location": "Île-de-France · Freelance / CDI · 40k-80k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/data-analyst/data-analyst-senior-55",
+      "posted_at": "2026-12-15T23:45:34+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-16T04:28:30.763023+00:00"
+    },
+    {
+      "url_hash": "7874a86ead98d36696c8370ee1a04f1a4fd7e995",
+      "title": "Ingénieur Sécurité Applicative - IA Agentique",
+      "company": "VISIAN",
+      "location": "Paris, Île-de-France · Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/administrateur-securite/ingenieur-securite-applicative-ia-agentique",
+      "posted_at": "2026-12-15T23:45:34+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-16T04:28:30.763028+00:00"
+    },
+    {
+      "url_hash": "8aa837e189a0229deec9a469e5468c70d0c16f9e",
+      "title": "Administrateur Sécurité des Données - DLP / Varonis",
+      "company": "VISIAN",
+      "location": "Paris, Île-de-France · Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/administrateur-de-base-de-donnee-oracle-sybase/administrateur-securite-des-donnees-dlp-varonis",
+      "posted_at": "2026-12-15T23:45:34+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-16T04:28:30.763032+00:00"
+    },
+    {
+      "url_hash": "34ba4dd6b18b4245a8659272afd238b96285f4ec",
+      "title": "Consultant Risques de crédit - Modélisation LGD IFRS9 - F/H",
+      "company": "INGENIANCE",
+      "location": "Paris · CDI / Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/consultant/consultant-risques-de-credit-modelisation-lgd-ifrs9-f-h",
+      "posted_at": "2026-12-15T23:45:34+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-16T04:28:30.763035+00:00"
+    },
+    {
+      "url_hash": "7c0933df9d735e737eb7c23fc09bb6fe663bd852",
+      "title": "Data Engineer Python / Kafka / Flink - F/H",
+      "company": "INGENIANCE",
+      "location": "Paris · CDI / Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/data-engineer-python-kafka-flink-f-h",
+      "posted_at": "2026-12-15T23:45:34+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-16T04:28:30.763039+00:00"
+    },
+    {
+      "url_hash": "ba22be6d02ca01396f537a3f33be026413cbb75d",
+      "title": "Data Support Analyst orienté Production / Data",
+      "company": "AVALIANCE",
+      "location": "Paris · Freelance · 400-550 €/jour",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-de-production/data-support-analyst-oriente-production-data",
+      "posted_at": "2026-12-15T23:45:34+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-16T04:28:30.763042+00:00"
+    },
+    {
+      "url_hash": "5941c78ea6e1c59cd9820b4f5a4184bdea3c5838",
+      "title": "Ingénieur Système Open N3 / Développeur orienté Production – Environnement Mainframe (H/F)",
+      "company": "OBJECTWARE",
+      "location": "Île-de-France · Freelance / CDI · 40k-55k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-de-production/ingenieur-systeme-open-n3-developpeur-oriente-production-environnement-mainframe-h-f",
+      "posted_at": "2026-12-15T17:41:37+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-16T04:28:30.763046+00:00"
+    },
+    {
+      "url_hash": "d5b76de5aa29a90e38bafc36b173dd612f43abfb",
+      "title": "Platform Engineer AWS & Kubernetes",
+      "company": "adbi",
+      "location": "Île-de-France · Freelance / CDI · 45k-55k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/data-engineer/platform-engineer-aws-kubernetes",
+      "posted_at": "2026-12-15T17:34:37+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-16T04:28:30.763050+00:00"
+    },
+    {
+      "url_hash": "6f34d2ed874bf8bc3b89e539f5f0232f4346803e",
+      "title": "Credit Risk Modeller PD / IRB (SAS / Python) - F/H",
+      "company": "INGENIANCE",
+      "location": "Paris · CDI / Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/consultant-decisionnel-bi-powerbi-sas-tableau/credit-risk-modeller-pd-irb-sas-python-f-h",
+      "posted_at": "2026-12-15T17:17:21+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-16T04:28:30.763054+00:00"
+    },
+    {
+      "url_hash": "fe7ca6ffee212df1d7ef32895b7bdf6496259f17",
+      "title": "DBA Oracle DevOps Senior - Exadata et Automatisation",
+      "company": "VISIAN",
+      "location": "Paris, Île-de-France · Freelance / CDI",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/administrateur-de-base-de-donnee-oracle-sybase/dba-oracle-devops-senior-exadata-et-automatisation",
+      "posted_at": "2026-12-15T17:04:14+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-16T04:28:30.763059+00:00"
+    },
+    {
+      "url_hash": "f75cfdd069e5f2730b50e3aa193bb3bbda00ec63",
+      "title": "Data Analyst H/F",
+      "company": "LeHibou",
+      "location": "Meudon, Île-de-France · Freelance · 500 €/jour",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/data-analyst/data-analyst-h-f-542",
+      "posted_at": "2026-12-15T14:42:37+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-16T04:28:30.763062+00:00"
+    },
+    {
+      "url_hash": "8047fdb49145a102658ba97690c5f79a478da448",
+      "title": "Expert Technique Hadoop / GCP Senior",
+      "company": "Craftman data",
+      "location": "Paris, Île-de-France · Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/architecte-technique/expert-technique-hadoop-gcp-senior",
+      "posted_at": "2026-12-15T14:20:53+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-16T04:28:30.763066+00:00"
+    },
+    {
+      "url_hash": "612f59cc0c86417e8a8d22a7e196e26650e9ecf7",
+      "title": "Data Architect Sénior – Plateforme Data GCP & Agents IA (600€ MAX)",
+      "company": "BEEZEN",
+      "location": "Île-de-France · Freelance · 600 €/jour",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/directeur-de-la-data-cdo/data-architect-senior-plateforme-data-gcp-agents-ia-600eur-max",
+      "posted_at": "2026-12-15T13:46:24+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-16T04:28:30.763070+00:00"
+    },
+    {
+      "url_hash": "bb3a212ed51a1bfda0de88b30e7429a04d906e38",
+      "title": "Data engineer - Microsoft Fabric / PowerBI & AI",
+      "company": "TIM Free",
+      "location": "Île-de-France · Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/consultant-decisionnel-bi-powerbi-sas-tableau/data-engineer-microsoft-fabric-powerbi-ai",
+      "posted_at": "2026-12-15T13:39:00+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-16T04:28:30.763074+00:00"
     }
   ]
 }
