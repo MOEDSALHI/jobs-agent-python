@@ -2287,6 +2287,248 @@
       "source": "freework",
       "score": 0.0,
       "created_at": "2026-12-17T17:32:16.558670+00:00"
+    },
+    {
+      "url_hash": "e9dd8a5fee53615b4fc0d3188ea78ed91d2610a6",
+      "title": "Développeur Python - Angular IA H/F",
+      "company": "ALTEN",
+      "location": "Boulogne-Billancourt - 92 · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86635150.html",
+      "posted_at": null,
+      "source": "hellowork",
+      "score": 1.0,
+      "created_at": "2026-12-18T15:54:05.110202+00:00"
+    },
+    {
+      "url_hash": "25a6487bb604c429374e2605bb3694851b69977d",
+      "title": "Senior Incident Response - Freelance (H/F)",
+      "company": "MPFS ",
+      "location": "Paris, Île-de-France · Freelance · 550-700 £GB/jour",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/incident-manager/senior-incident-response-freelance-h-f",
+      "posted_at": "2026-12-18T14:44:40+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-18T15:54:05.110236+00:00"
+    },
+    {
+      "url_hash": "3808b8b28c2c0a5c567fb5dd50bb36a7183fdb69",
+      "title": "Software Engineer Python - Trading OTC - F/H",
+      "company": "INGENIANCE",
+      "location": "Paris · CDI / Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/software-engineer-python-trading-otc-f-h",
+      "posted_at": "2026-12-18T14:15:13+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-18T15:54:05.110244+00:00"
+    },
+    {
+      "url_hash": "5eb010eb819b2559d5c26138866b1da24daab6de",
+      "title": "Data Scientist - Senior (6 ans et plus)",
+      "company": "Digistrat consulting",
+      "location": "Paris, Île-de-France · Freelance / CDI · 40k-65k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/data-scientist/data-scientist-senior-6-ans-et-plus",
+      "posted_at": "2026-12-18T14:13:04+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-18T15:54:05.110249+00:00"
+    },
+    {
+      "url_hash": "0ca7f6e0d13bfc2fbc5e42146ba7551735d763b9",
+      "title": "Dev Python Backend - CIB (6 ans et plus)",
+      "company": "Digistrat consulting",
+      "location": "Paris, Île-de-France · Freelance / CDI · 40k-75k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/dev-python-backend-cib-6-ans-et-plus-5",
+      "posted_at": "2026-12-18T13:59:49+00:00",
+      "source": "freework",
+      "score": 2.0,
+      "created_at": "2026-12-18T15:54:05.110253+00:00"
+    },
+    {
+      "url_hash": "8f1eb9a9f609bfa111db4b61c6031b78bcfda87a",
+      "title": "SENIOR Data Scientist IA / SQL-Python (6 ans et plus)",
+      "company": "Digistrat consulting",
+      "location": "Paris · Freelance / CDI · 45k-70k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-base-de-donnees-sql-pl-sql-oracle/senior-data-scientist-ia-sql-python-6-ans-et-plus-4",
+      "posted_at": "2026-12-18T13:59:10+00:00",
+      "source": "freework",
+      "score": 2.0,
+      "created_at": "2026-12-18T15:54:05.110258+00:00"
+    },
+    {
+      "url_hash": "907ddeb39ae939e78e5d7e8b13a35f02b348334c",
+      "title": "SENIOR Data Engineer (6 ans et plus)",
+      "company": "Digistrat consulting",
+      "location": "Paris · Freelance / CDI · 50k-75k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/data-engineer/senior-data-engineer-6-ans-et-plus-4",
+      "posted_at": "2026-12-18T13:58:50+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-18T15:54:05.110262+00:00"
+    },
+    {
+      "url_hash": "f9070878cb79fe9c6cb5b31640d8a280b8e9b827",
+      "title": "Analyste SOC et CERT - Gestion de la surface d'attaque - N3",
+      "company": "KEONI CONSULTING",
+      "location": "Paris, Île-de-France · CDI / CDD / Freelance · 20k-40k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/analyste-programmeur/analyste-soc-et-cert-gestion-de-la-surface-d-attaque-n3",
+      "posted_at": "2026-12-18T13:55:23+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-18T15:54:05.110266+00:00"
+    },
+    {
+      "url_hash": "a247514dac27874302fdb5edffdd2b316a168f9e",
+      "title": "Commando Python /FX Option",
+      "company": "Digistrat consulting",
+      "location": "Paris · CDI / Freelance · 40k-55k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/commando-python-fx-option-45",
+      "posted_at": "2026-12-18T13:43:04+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-18T15:54:05.110270+00:00"
+    },
+    {
+      "url_hash": "20e8f9dfcdc0813c1e8f35be9d00bd4c7616084a",
+      "title": "Développeur Python-Linux-SQL",
+      "company": "Digistrat consulting",
+      "location": "Paris · Freelance / CDI · 38k-60k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-base-de-donnees-sql-pl-sql-oracle/developpeur-python-linux-sql-48",
+      "posted_at": "2026-12-18T13:37:43+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-18T15:54:05.110273+00:00"
+    },
+    {
+      "url_hash": "c13dcc5cb1e67aa43da1790514ce445d119f5d83",
+      "title": "Commando Python VBA Equity",
+      "company": "Digistrat consulting",
+      "location": "Paris · Freelance / CDI · 45k-65k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-autre-langage-cobol-perl-vba-ruby-shell/commando-python-vba-equity-98",
+      "posted_at": "2026-12-18T13:36:32+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-18T15:54:05.110277+00:00"
+    },
+    {
+      "url_hash": "429275c6a816aca5abdaa3b5ad1e492446f9e458",
+      "title": "Commando-Ingénieur financier Produits structurés / Python",
+      "company": "Digistrat consulting",
+      "location": "Paris · Freelance / CDI · 40k-60k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/commando-ingenieur-financier-produits-structures-python-199",
+      "posted_at": "2026-12-18T13:36:08+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-18T15:54:05.110282+00:00"
+    },
+    {
+      "url_hash": "40f1a301f334cd45d657d31964e4850c19755fe8",
+      "title": "Consultant(e) senior Réponse à incident cyber",
+      "company": "INEXSYA",
+      "location": "Paris, Île-de-France · Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/consultant/consultant-e-senior-reponse-a-incident-cyber-1",
+      "posted_at": "2026-12-18T13:23:01+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-18T15:54:05.110286+00:00"
+    },
+    {
+      "url_hash": "b4643d3078116be3c4d0353346849e1333f0fe91",
+      "title": "Consultant(e) senior Forensic et réponse à incident cyber",
+      "company": "INEXSYA",
+      "location": "Paris, Île-de-France · Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/consultant/consultant-e-senior-forensic-et-reponse-a-incident-cyber-1",
+      "posted_at": "2026-12-18T13:17:41+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-18T15:54:05.110290+00:00"
+    },
+    {
+      "url_hash": "a95e14994fd488887564579eaf7d2b2be9d6ded0",
+      "title": "administrateur SQL H/F",
+      "company": "ELIADIS",
+      "location": "Paris · Freelance / CDI",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-base-de-donnees-sql-pl-sql-oracle/administrateur-sql-h-f-1",
+      "posted_at": "2026-12-18T11:24:14+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-18T15:54:05.110294+00:00"
+    },
+    {
+      "url_hash": "c87f10ee4610c09ada519cee3302d95de0094f6e",
+      "title": "Consultant QA Senior / Expert Recette API & Flux Financiers",
+      "company": "Synanto",
+      "location": "Île-de-France · Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-test-et-validation-testeur-qa/consultant-qa-senior-expert-recette-api-flux-financiers",
+      "posted_at": "2026-12-18T11:10:57+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-18T15:54:05.110299+00:00"
+    },
+    {
+      "url_hash": "dc9773db6ab282741a13201f4663871a717485d6",
+      "title": "Expert OpenText SMAX – ITSM / ITAM-HAM / uCMDB (H/F)",
+      "company": "CAT-AMANIA",
+      "location": "Paris · Freelance / CDI · 43k-55k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/expert-seo-consultant-referencement/expert-opentext-smax-itsm-itam-ham-ucmdb-h-f",
+      "posted_at": "2026-12-18T10:55:46+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-18T15:54:05.110303+00:00"
+    },
+    {
+      "url_hash": "352d661083c346687c75c0ca537f4920573ead60",
+      "title": "AMOA Décisionnel / DATA – Business Analyst BI",
+      "company": "Synanto",
+      "location": "Paris, Île-de-France · Freelance / CDI",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/consultant-decisionnel-bi-powerbi-sas-tableau/amoa-decisionnel-data-business-analyst-bi",
+      "posted_at": "2026-12-18T10:48:01+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-18T15:54:05.110307+00:00"
+    },
+    {
+      "url_hash": "e124bd6b98705e193543a95d1c875c042f36d4df",
+      "title": "Consultant(e) senior réponse à incident cyber",
+      "company": "Gamme solutions",
+      "location": "Île-de-France · Freelance / CDI / CDD",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/consultant/consultant-e-senior-reponse-a-incident-cyber",
+      "posted_at": "2026-12-18T09:18:48+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-18T15:54:05.110311+00:00"
+    },
+    {
+      "url_hash": "15727e07400f6890f5ab9a61ad561005307b4196",
+      "title": "Consultant(e) senior forensic et réponse à incident cyber",
+      "company": "Gamme solutions",
+      "location": "Île-de-France · Freelance / CDI / CDD",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/consultant/consultant-e-senior-forensic-et-reponse-a-incident-cyber",
+      "posted_at": "2026-12-18T09:16:09+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-18T15:54:05.110316+00:00"
+    },
+    {
+      "url_hash": "52118a8d2064c6dcb980f2dc3dd6dce93fb25628",
+      "title": "Développeur NodeJS",
+      "company": "CAT-AMANIA",
+      "location": "Levallois-Perret, Île-de-France · CDI · 40k-60k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-autre-langage-cobol-perl-vba-ruby-shell/developpeur-nodejs-python",
+      "posted_at": "2026-12-17T23:45:49+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-18T15:54:05.110323+00:00"
+    },
+    {
+      "url_hash": "e11fa512d769af7a927a16d4e89b420b45514afd",
+      "title": "Développeur RAD Front Office - Excel VBA, C#, Python - F/H",
+      "company": "INGENIANCE",
+      "location": "Paris · CDI / Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-autre-langage-cobol-perl-vba-ruby-shell/developpeur-rad-front-office-excel-vba-c-python-f-h",
+      "posted_at": "2026-12-17T23:00:52+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-18T15:54:05.110333+00:00"
     }
   ]
 }
