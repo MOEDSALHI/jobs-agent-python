@@ -2529,6 +2529,72 @@
       "source": "freework",
       "score": 1.0,
       "created_at": "2026-12-18T15:54:05.110333+00:00"
+    },
+    {
+      "url_hash": "d8f3dfe06b667204ed004d1b745fcd77c19836e5",
+      "title": "Développeur Python Angular IA H/F",
+      "company": "ALTEN",
+      "location": "Paris - 75 · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86640199.html",
+      "posted_at": null,
+      "source": "hellowork",
+      "score": 1.0,
+      "created_at": "2026-12-18T17:16:29.006443+00:00"
+    },
+    {
+      "url_hash": "898710c0d7d666ad1d7c684cdd849bf2cba4cfde",
+      "title": "Développeur Full Stack Angular / Python - Plateforme de données Crédit",
+      "company": "VISIAN",
+      "location": "Paris, Île-de-France · Freelance / CDI",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/developpeur-full-stack-angular-python-plateforme-de-donnees-credit",
+      "posted_at": "2026-12-18T17:12:47+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-18T17:16:29.006469+00:00"
+    },
+    {
+      "url_hash": "e4bc345570a397aaf00bb39acb8680c5f12ab67a",
+      "title": "Ingénieur DevOps Automation & Observability - Référent Technique - F/H",
+      "company": "INGENIANCE",
+      "location": "Paris · CDI / Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-devops-cloud/ingenieur-devops-automation-observability-referent-technique-f-h",
+      "posted_at": "2026-12-18T16:19:22+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-18T17:16:29.006477+00:00"
+    },
+    {
+      "url_hash": "983fd3a8ac92ab5c469171df7a976d3ad2afab6a",
+      "title": "Commando Senior C# / Python (9 ans et plus)",
+      "company": "Digistrat consulting",
+      "location": "Paris · Freelance / CDI · 50k-75k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/commando-senior-c-python-9-ans-et-plus",
+      "posted_at": "2026-12-18T16:18:34+00:00",
+      "source": "freework",
+      "score": 2.0,
+      "created_at": "2026-12-18T17:16:29.006481+00:00"
+    },
+    {
+      "url_hash": "bf93a135a437f4b895be0f229696acba5df54990",
+      "title": "Référent Technique Support N3 Kubernetes / Spark / Airflow - F/H",
+      "company": "INGENIANCE",
+      "location": "Paris · CDI / Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/architecte-technique/referent-technique-support-n3-kubernetes-spark-airflow-f-h",
+      "posted_at": "2026-12-18T16:17:21+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-18T17:16:29.006485+00:00"
+    },
+    {
+      "url_hash": "89ca95fb06db94d7746c6b9934dd423d8c2ed3fa",
+      "title": "Tech Lead Full Stack Python (9 ans et plus)",
+      "company": "Digistrat consulting",
+      "location": "Paris, Île-de-France · Freelance / CDI · 45k-75k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/tech-lead-full-stack-python-9-ans-et-plus",
+      "posted_at": "2026-12-18T16:16:04+00:00",
+      "source": "freework",
+      "score": 2.0,
+      "created_at": "2026-12-18T17:16:29.006489+00:00"
     }
   ]
 }
