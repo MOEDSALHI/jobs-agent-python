@@ -2606,6 +2606,28 @@
       "source": "freework",
       "score": 1.0,
       "created_at": "2026-12-19T15:06:54.242027+00:00"
+    },
+    {
+      "url_hash": "1432566f62085f4326183d48a60807df7bd1b38c",
+      "title": "Tech Lead Data GCP",
+      "company": "Actual Talent",
+      "location": "Paris, Île-de-France · Freelance · 500-600 €/jour",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/lead-developer/tech-lead-data-gcp-19",
+      "posted_at": "2026-12-20T08:07:36+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-20T15:23:41.594621+00:00"
+    },
+    {
+      "url_hash": "fc2ae63c79ee2abf32c4c602180a035fe71dd74a",
+      "title": "Data Engineer GCP (BigQuery, Dataflow, dbt)",
+      "company": "Actual Talent",
+      "location": "Paris, Île-de-France · Freelance · 500-600 €/jour",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/data-engineer/data-engineer-gcp-bigquery-dataflow-dbt",
+      "posted_at": "2026-12-20T07:27:09+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-20T15:23:41.594637+00:00"
     }
   ]
 }
