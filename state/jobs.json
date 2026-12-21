@@ -2639,6 +2639,237 @@
       "source": "freework",
       "score": 1.0,
       "created_at": "2026-12-20T19:47:51.666203+00:00"
+    },
+    {
+      "url_hash": "df1663dfea14d2ef06d7903db2e8b67d20c546ce",
+      "title": "Développeur Full Stack Python & ReactJs – Confirmé (H/F)",
+      "company": "WINSIDE Technology",
+      "location": "Paris, Île-de-France · Freelance · 400-550 €/jour",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/developpeur-full-stack-python-reactjs-confirme-h-f",
+      "posted_at": "2026-12-21T18:27:47+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-21T19:17:46.416802+00:00"
+    },
+    {
+      "url_hash": "f3b3bced412f581514fb3e5c8c67e59d078cc7dc",
+      "title": "AI Engineer & Python Developer Senior (RAG, agents) - F/H",
+      "company": "INGENIANCE",
+      "location": "Paris · CDI / Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/ai-engineer-python-developer-senior-rag-agents-f-h",
+      "posted_at": "2026-12-21T17:44:09+00:00",
+      "source": "freework",
+      "score": 2.0,
+      "created_at": "2026-12-21T19:17:46.416814+00:00"
+    },
+    {
+      "url_hash": "765bd343dc4eca8969dc48ed5a9a52f6f35cae8f",
+      "title": "Data Engineer Senior – Data Products Maintenance",
+      "company": "LeHibou",
+      "location": "Paris · Freelance · 750 €/jour",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/data-engineer/data-engineer-senior-data-products-maintenance",
+      "posted_at": "2026-12-21T17:09:40+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-21T19:17:46.416819+00:00"
+    },
+    {
+      "url_hash": "675aff2254c5cdab615d79f42521092fc9a2313e",
+      "title": "Data Engineer Senior – Azure / Python / PySpark / Databricks",
+      "company": "Craftman data",
+      "location": "Paris, Île-de-France · Freelance / CDI",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/data-engineer-senior-azure-python-pyspark-databricks",
+      "posted_at": "2026-12-21T16:21:46+00:00",
+      "source": "freework",
+      "score": 2.0,
+      "created_at": "2026-12-21T19:17:46.416824+00:00"
+    },
+    {
+      "url_hash": "ac650b417ab7c6448eebf026c16897d0d0313a38",
+      "title": "Data Engineer Senior Databricks / AWS – Observabilité data et IA agentique",
+      "company": "Craftman data",
+      "location": "Paris, Île-de-France · Freelance / CDI",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/data-engineer/data-engineer-senior-databricks-aws-observabilite-data-et-ia-agentique",
+      "posted_at": "2026-12-21T16:18:51+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-21T19:17:46.416829+00:00"
+    },
+    {
+      "url_hash": "32ef8fcda41dafeb223948b57a0633a9d94eed7f",
+      "title": "Data Engineer Microsoft Fabric (H/F)",
+      "company": "Raedy",
+      "location": "Paris, Île-de-France · CDI",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/consultant-microsoft-sharepoint-365/data-engineer-microsoft-fabric-h-f-6",
+      "posted_at": "2026-12-21T15:51:40+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-21T19:17:46.416836+00:00"
+    },
+    {
+      "url_hash": "a687e3b14fb7b1ddd9c08119148873fddde16408",
+      "title": "Ingénieur IA générative / Agents (H/F)",
+      "company": "Raedy",
+      "location": "Paris, Île-de-France · CDI",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-apres-vente/ingenieur-ia-generative-agents-h-f",
+      "posted_at": "2026-12-21T15:47:05+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-21T19:17:46.416841+00:00"
+    },
+    {
+      "url_hash": "cc2f0ebeaeb4957df563b2ec2bd04e2a765a8e73",
+      "title": "Data Engineer GCP (H/F)",
+      "company": "Raedy",
+      "location": "Paris, Île-de-France · CDI",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/data-engineer/data-engineer-gcp-h-f-52",
+      "posted_at": "2026-12-21T15:43:34+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-21T19:17:46.416845+00:00"
+    },
+    {
+      "url_hash": "09efda02dcb798cbd040285451a74c76b4dc836c",
+      "title": "Ingénieur Cloud / DevOps Azure (H/F)",
+      "company": "Raedy",
+      "location": "Île-de-France · CDI",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-devops-cloud/ingenieur-cloud-devops-azure-h-f",
+      "posted_at": "2026-12-21T15:33:16+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-21T19:17:46.416888+00:00"
+    },
+    {
+      "url_hash": "ebcf1c0a6ba1c1bec79cca2e04486e374be7c58b",
+      "title": "Développeur Python Senior - IA Agentique / LangChain & Google ADK (F/H)",
+      "company": "CELAD",
+      "location": "Paris, Île-de-France · Freelance · 500-600 €/jour",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/developpeur-python-senior-ia-agentique-langchain-google-adk-f-h",
+      "posted_at": "2026-12-21T14:06:22+00:00",
+      "source": "freework",
+      "score": 2.0,
+      "created_at": "2026-12-21T19:17:46.416893+00:00"
+    },
+    {
+      "url_hash": "ba76831734b48770e18988d63c8738ef8d4989be",
+      "title": "Senior Software Engineer Java / Python - IA Agentique & Spring AI (F/H)",
+      "company": "CELAD",
+      "location": "Paris, Île-de-France · Freelance · 500-600 €/jour",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-java-kotlin-groovy-scala/senior-software-engineer-java-python-ia-agentique-spring-ai-f-h",
+      "posted_at": "2026-12-21T13:57:13+00:00",
+      "source": "freework",
+      "score": 2.0,
+      "created_at": "2026-12-21T19:17:46.416897+00:00"
+    },
+    {
+      "url_hash": "eb6c39df3db4f598caaf9b4e57344d0dfbc5216f",
+      "title": "Administrateur(trice) infrastructure Control-M",
+      "company": "LeHibou",
+      "location": "Guyancourt, Île-de-France · Freelance · 550 €/jour",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/administrateur-de-base-de-donnee-oracle-sybase/administrateur-trice-infrastructure-control-m",
+      "posted_at": "2026-12-21T13:55:23+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-21T19:17:46.416902+00:00"
+    },
+    {
+      "url_hash": "0a20babb65c604040fae28e7ae82012a3814e055",
+      "title": "Technical Leader en sécurité opérationnelle – Microsegmentation NSX et Illumio (N3)",
+      "company": "KEONI CONSULTING",
+      "location": "Paris, Île-de-France · CDI / CDD / Freelance · 20k-40k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/administrateur-securite/technical-leader-en-securite-operationnelle-microsegmentation-nsx-et-illumio-n3",
+      "posted_at": "2026-12-21T13:26:25+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-21T19:17:46.416906+00:00"
+    },
+    {
+      "url_hash": "4451e16e9cda6b674df7b366ebdfdf6dd63aeb59",
+      "title": "Développeur Python back-end (H/F)",
+      "company": "Raedy",
+      "location": "Île-de-France · CDI",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/developpeur-python-back-end-h-f-1",
+      "posted_at": "2026-12-21T11:19:04+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-21T19:17:46.416909+00:00"
+    },
+    {
+      "url_hash": "3e151ee1e14d717cb772184cd9621bc2750cd84b",
+      "title": "Data Ingénieur PySpark",
+      "company": "Novagen Conseil",
+      "location": "75009, Paris, Île-de-France · CDI · 40k-50k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/directeur-de-la-data-cdo/data-ingenieur-pyspark",
+      "posted_at": "2026-12-21T11:03:58+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-21T19:17:46.416913+00:00"
+    },
+    {
+      "url_hash": "1200b996e4af93d40d9a6aac6a91558b3c21ed4f",
+      "title": "Développeur SIG Python / Open Source",
+      "company": "Intuition IT Solutions Ltd.",
+      "location": "Paris, Île-de-France · Freelance · 500-550 €/jour",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/developpeur-sig-python-open-source",
+      "posted_at": "2026-12-21T10:38:16+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-21T19:17:46.416917+00:00"
+    },
+    {
+      "url_hash": "525c78a7ceef3ff8fb6467fc3fb28c3180d06816",
+      "title": "Data Engineer",
+      "company": "LeHibou",
+      "location": "La Garenne-Colombes, Île-de-France · Freelance · 550 €/jour",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/data-engineer/data-engineer-1460",
+      "posted_at": "2026-12-21T09:33:49+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-21T19:17:46.416921+00:00"
+    },
+    {
+      "url_hash": "a318aa1e90ca9b6106891469afbe6e1e96c001dc",
+      "title": "Développeur Front-End React – Accessibilité (RGAA/WCAG) – H/F",
+      "company": "CAT-AMANIA",
+      "location": "Île-de-France · Freelance / CDI · 40k-45k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-front-end-javascript-node-react-angular-vue/developpeur-front-end-react-accessibilite-rgaa-wcag-h-f",
+      "posted_at": "2026-12-21T09:20:14+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-21T19:17:46.416925+00:00"
+    },
+    {
+      "url_hash": "d492ea0e7303aade0ce3b445a5b62931960eeb44",
+      "title": "Ingénieur IA Générative / AI Engineer secteur bancaire",
+      "company": "TLTI Informatique",
+      "location": "Guyancourt, Île-de-France · Freelance / CDI · 40k-45k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-apres-vente/ingenieur-ia-generative-ai-engineer-secteur-bancaire",
+      "posted_at": "2026-12-21T09:13:45+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-21T19:17:46.416929+00:00"
+    },
+    {
+      "url_hash": "c445e2c89a0a583bb6239826386c90218f14bfc3",
+      "title": "Ingénieur MLOps / LLMOps secteur bancaire",
+      "company": "TLTI Informatique",
+      "location": "Guyancourt, Île-de-France · Freelance · 500-600 €/jour",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-apres-vente/ingenieur-mlops-llmops-secteur-bancaire",
+      "posted_at": "2026-12-21T09:04:52+00:00",
+      "source": "freework",
+      "score": 0.0,
+      "created_at": "2026-12-21T19:17:46.416933+00:00"
+    },
+    {
+      "url_hash": "4851322b69ec60a83460583c55005559ca4a815e",
+      "title": "Senior Gen IA / Expert AI DevOps Engineer (H/F)",
+      "company": "Mosofty",
+      "location": "Fontenay-sous-Bois, Île-de-France · Freelance / CDI",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-devops-cloud/senior-gen-ia-expert-ai-devops-engineer-h-f",
+      "posted_at": "2026-12-20T19:53:30+00:00",
+      "source": "freework",
+      "score": 1.0,
+      "created_at": "2026-12-21T19:17:46.416952+00:00"
     }
   ]
 }
