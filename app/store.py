@@ -41,20 +41,29 @@ def save_jobs(state_path: str, jobs: list[dict], max_jobs: int = 1000) -> None:
         encoding="utf-8",
     )
 
-def save_new(state_path: str, jobs: Iterable[Job], max_jobs: int = 1000) -> list[Job]:
-    existing_jobs = load_jobs(state_path)
+
+def _unseen(existing_jobs: list[dict], jobs: Iterable[Job]) -> list[Job]:
     existing_hashes = {job["url_hash"] for job in existing_jobs}
-
     new: List[Job] = []
-
     for job in jobs:
         url_hash = _h(str(job.url))
-
         if url_hash in existing_hashes:
             continue
+        existing_hashes.add(url_hash)
+        new.append(job)
+    return new
 
+
+def unseen_jobs(state_path: str, jobs: Iterable[Job]) -> list[Job]:
+    return _unseen(load_jobs(state_path), jobs)
+
+
+def save_new(state_path: str, jobs: Iterable[Job], max_jobs: int = 1000) -> list[Job]:
+    existing_jobs = load_jobs(state_path)
+    new = _unseen(existing_jobs, jobs)
+    for job in new:
         job_dict = {
-            "url_hash": url_hash,
+            "url_hash": _h(str(job.url)),
             "title": job.title,
             "company": job.company,
             "location": job.location,
@@ -66,8 +75,6 @@ def save_new(state_path: str, jobs: Iterable[Job], max_jobs: int = 1000) -> list
         }
 
         existing_jobs.append(job_dict)
-        existing_hashes.add(url_hash)
-        new.append(job)
 
     save_jobs(state_path, existing_jobs, max_jobs)
     return new

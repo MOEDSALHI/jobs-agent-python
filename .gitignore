@@ -5,3 +5,4 @@ __pycache__/
 .DS_Store
 *.deb
 .vscode/
+state/offres*.html

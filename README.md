@@ -1,6 +1,6 @@
 # jobs-agent-python
 
-Application de veille automatisée d’offres d’emploi Python, conçue comme base évolutive vers un assistant intelligent de recherche d’opportunités intégrant progressivement des approches IA / LLM.
+Veille automatisée pour les postes de développement Python et d’IA appliquée en Île-de-France, en CDI ou en freelance.
 
 L’application récupère des offres depuis plusieurs job boards français, applique un filtrage métier, conserve uniquement les nouvelles annonces pertinentes, puis déclenche des notifications.
 
@@ -30,10 +30,10 @@ Aujourd’hui, le projet fonctionne sur des règles explicites.
 
 ## Fonctionnalités actuelles
 
-* Scraping multi-sources via Playwright
-* Filtrage par mots-clés métier
-* Scoring simple des offres
-* Déduplication SQLite
+* Collecte par HTTP et Playwright
+* Filtrage des titres, des liens et des descriptions disponibles
+* Classement selon les compétences, la séniorité et le télétravail
+* Déduplication des liens dans `state/jobs.json`
 * Notification email
 * Notification Telegram (optionnelle)
 * API FastAPI
@@ -44,11 +44,13 @@ Aujourd’hui, le projet fonctionne sur des règles explicites.
 
 ## Sources actuellement utilisées
 
-* APEC
-* HelloWork
-* Welcome to the Jungle
+* Sur **APEC et HelloWork**, l’agent complète les recherches directes avec les offres que France Travail attribue explicitement à ces deux partenaires. Il récupère le descriptif et le lien d’origine quand ils sont disponibles. Si le lien manque, il conserve la fiche France Travail. Lorsque les sites bloquent les recherches directes, la couverture dépend des annonces rediffusées.
+* Sur **Welcome to the Jungle**, l’agent lit les données publiques des pages Développeur Python, Ingénieur IA et Machine Learning Engineer. Aucun compte WTTJ n’est nécessaire.
+* Sur **Free-Work**, l’agent conserve les offres Python avec une fiche accessible sur ce site.
 
-L’architecture permet d’ajouter facilement d’autres sources.
+Les recherches ciblent les trois derniers jours. La collecte est bornée à trois pages de 100 résultats par recherche France Travail, 35 descriptifs partenaires et deux pages par métier sur Welcome to the Jungle. Les résultats peuvent donc être partiels.
+
+Le classement favorise les profils seniors Python, Django, FastAPI et les applications IA (LLM, RAG, agents). React, Vue.js, Celery et PostgreSQL apportent des points supplémentaires. Les stages, l’alternance et les postes juniors sont écartés. La variable `KEYWORDS` remplace la liste par défaut. Si un ancien fichier `.env` contient seulement `python,fastapi,django,backend`, supprimer cette ligne ou reprendre la liste de `.env.example` pour inclure les métiers IA.
 
 ---
 
@@ -66,13 +68,20 @@ poetry install
 poetry run playwright install --with-deps chromium
 ```
 
-### Test rapide des scrapers
+### Aperçu local
 
 ```bash
 poetry run python scratch_test.py
+poetry run python scratch_test.py --sources apec hellowork wttj --html state/offres-python-ia.html
 ```
 
+L’aperçu affiche aussi les offres déjà vues. Il fonctionne sans identifiants SMTP, ne modifie pas l’historique et n’envoie aucune notification. La seconde commande crée un fichier HTML avec les annonces des trois sites sélectionnés et les compétences repérées.
+
+Les tests hors ligne se lancent avec `poetry run python -m pytest -q`.
+
 ### Exécution complète locale
+
+Configurer les variables `MAIL_SMTP_HOST`, `MAIL_SMTP_USER`, `MAIL_SMTP_PASS` et `MAIL_TO` dans `.env` avant de lancer le batch. Chaque envoi contient jusqu’à 40 nouvelles annonces. Les offres au-delà de cette limite restent éligibles au prochain passage si elles sont encore présentes. La notification Telegram facultative reprend les 20 premières.
 
 ```bash
 poetry run python -m app.batch

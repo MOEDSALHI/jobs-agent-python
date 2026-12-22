@@ -3,15 +3,17 @@ from __future__ import annotations
 import asyncio
 from collections import defaultdict
 from email.message import EmailMessage
-from typing import Any, List
+from datetime import datetime
+from typing import List
 
 import structlog
 from aiosmtplib import SMTP
 from aiosmtplib.errors import SMTPException
 from jinja2 import Template
 
-from .config import S
+from .config import S, TZINFO
 from .models import Job
+from .scoring import matched_skills
 
 log = structlog.get_logger()
 
@@ -19,7 +21,7 @@ log = structlog.get_logger()
 def _format_date(job: Job) -> str:
     if not job.posted_at:
         return "Date non disponible"
-    return job.posted_at.strftime("%d/%m/%Y")
+    return job.posted_at.astimezone(TZINFO).strftime("%d/%m/%Y")
 
 
 def _format_company(job: Job) -> str:
@@ -44,16 +46,25 @@ def _group_jobs_by_source(jobs: List[Job]) -> dict[str, List[Job]]:
 
 TPL = Template(
     """
-    <html>
-    <body style="font-family: Arial, sans-serif; color: #222; line-height: 1.5;">
-      <h2 style="margin-bottom: 8px;">Offres Python du jour ({{ total }})</h2>
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Offres Python et IA du {{ date }}</title>
+    </head>
+    <body style="font-family: Arial, sans-serif; color: #222; line-height: 1.5; max-width: 1100px; margin: 24px auto; padding: 0 16px;">
+      <h2 style="margin-bottom: 8px;">Offres Python et IA du {{ date }} ({{ total }})</h2>
       <p style="margin-top: 0; color: #666;">
-        Voici les nouvelles offres détectées, regroupées par job board.
+        {{ "Aperçu incluant les offres déjà vues" if preview else "Nouvelles offres" }}
+        · Île-de-France · CDI et freelance<br>
+        Le score favorise Python, l’IA appliquée, les frameworks web et les postes seniors.
+        Les compétences repérées figurent sous chaque titre.
       </p>
 
       {% for source, jobs in grouped_jobs.items() %}
         <h3 style="margin-top: 24px; margin-bottom: 8px; color: #0f172a;">
-          {{ source|upper }} ({{ jobs|length }})
+          {{ names.get(source, source) }} ({{ jobs|length }})
         </h3>
 
         <table cellpadding="8" cellspacing="0" border="0" width="100%" style="border-collapse: collapse; margin-bottom: 16px;">
@@ -61,7 +72,7 @@ TPL = Template(
             <tr style="background-color: #f3f4f6; text-align: left;">
               <th>Titre</th>
               <th>Entreprise</th>
-              <th>Lieu</th>
+              <th>Lieu et contrat</th>
               <th>Date</th>
               <th>Score</th>
             </tr>
@@ -73,10 +84,11 @@ TPL = Template(
                   <a href="{{ j.url }}" style="color: #2563eb; text-decoration: none;">
                     {{ j.title }}
                   </a>
+                  <div style="font-size: 13px; color: #475569;">{{ matched_skills(j) }}</div>
                 </td>
-                <td>{{ j.company_display }}</td>
-                <td>{{ j.location_display }}</td>
-                <td>{{ j.date_display }}</td>
+                <td>{{ company(j) }}</td>
+                <td>{{ location(j) }}</td>
+                <td>{{ posted(j) }}</td>
                 <td>{{ "%.1f"|format(j.score) }}</td>
               </tr>
             {% endfor %}
@@ -85,8 +97,28 @@ TPL = Template(
       {% endfor %}
     </body>
     </html>
-    """
+    """,
+    autoescape=True,
 )
+
+
+def render_html(jobs: list[Job], *, preview: bool = False) -> str:
+    return TPL.render(
+        grouped_jobs=_group_jobs_by_source(jobs),
+        names={
+            "apec": "APEC",
+            "hellowork": "HelloWork",
+            "wttj": "Welcome to the Jungle",
+            "freework": "Free-Work",
+        },
+        date=datetime.now(TZINFO).strftime("%d/%m/%Y"),
+        preview=preview,
+        total=len(jobs),
+        posted=_format_date,
+        company=_format_company,
+        location=_format_location,
+        matched_skills=matched_skills,
+    )
 
 
 async def send_email(jobs: List[Job]) -> None:
@@ -94,36 +126,13 @@ async def send_email(jobs: List[Job]) -> None:
         log.info("email_skip_empty")
         return
 
-    enriched_jobs: list[dict[str, Any]] = []
-    for job in jobs:
-        enriched_jobs.append(
-            {
-                "title": job.title,
-                "url": str(job.url),
-                "source": job.source,
-                "score": job.score,
-                "company_display": _format_company(job),
-                "location_display": _format_location(job),
-                "date_display": _format_date(job),
-            }
-        )
-
-    # Reconstruction en dict par source
-    grouped_jobs: dict[str, List[dict]] = defaultdict(list)
-    for e in enriched_jobs:
-        grouped_jobs[e["source"]].append(e)
-
-    grouped_jobs = dict(sorted(grouped_jobs.items(), key=lambda item: item[0]))
-    for source in grouped_jobs:
-        grouped_jobs[source] = sorted(grouped_jobs[source], key=lambda j: -j["score"])
-
     email_msg = EmailMessage()
     email_msg["From"] = S.MAIL_SMTP_USER
     email_msg["To"] = S.MAIL_TO
-    email_msg["Subject"] = f"Offres Python du jour ({len(jobs)})"
+    email_msg["Subject"] = f"Offres Python et IA du jour ({len(jobs)})"
     email_msg["Reply-To"] = S.MAIL_SMTP_USER
 
-    html = TPL.render(grouped_jobs=grouped_jobs, total=len(jobs))
+    html = render_html(jobs)
     email_msg.set_content("Votre client mail ne supporte pas la version HTML.")
     email_msg.add_alternative(html, subtype="html")
 

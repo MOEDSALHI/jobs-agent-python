@@ -1,13 +1,37 @@
+"""Preview agent matches without saving state or sending notifications."""
+
+import argparse
 import asyncio
-from app.scrapers import apec, wttj, hellowork, freework
+from pathlib import Path
 
-async def main():
-    for fn in (apec.scrape, wttj.scrape, hellowork.scrape, freework.scrape):
-        name = fn.__module__.split('.')[-1]
-        print(f"== {name} ==")
-        jobs = await fn()
-        print(name, "count:", len(jobs))
-        for j in jobs[:5]:
-            print("-", j.title[:80], j.url)
+from app.notify_email import render_html
+from app.runner import collect_matches
 
-asyncio.run(main())
+SOURCES = ("apec", "hellowork", "wttj", "freework")
+
+
+async def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--sources", nargs="+", choices=SOURCES, default=SOURCES)
+    parser.add_argument(
+        "--html", type=Path, help="Fichier HTML à créer pour consulter les offres"
+    )
+    args = parser.parse_args()
+    if args.html and args.html.suffix.lower() != ".html":
+        parser.error("Le nom du fichier doit se terminer par .html")
+    jobs = await collect_matches(args.sources)
+    for source in args.sources:
+        group = [job for job in jobs if job.source == source]
+        print(f"\n{source.upper()} — {len(group)} offre(s)")
+        for job in group:
+            print(
+                f"  {job.score:4.1f}  {job.title} | {job.company or '—'} | {job.location or '—'}"
+            )
+            print(f"        {job.url}")
+    if args.html:
+        args.html.parent.mkdir(parents=True, exist_ok=True)
+        args.html.write_text(render_html(jobs, preview=True), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
