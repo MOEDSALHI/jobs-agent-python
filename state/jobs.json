@@ -1066,6 +1066,160 @@
       "source": "freework",
       "score": 6.5,
       "created_at": "2026-12-24T18:11:28.886146+00:00"
+    },
+    {
+      "url_hash": "a27fa4338d8cdbefd1f49b560646cf5a3456c5ea",
+      "title": "Tech Lead Full Stack Python / IA générative et agentique H/F",
+      "company": "Ingeniance",
+      "location": "75 - Paris 1er Arrondissement · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86798748.html",
+      "posted_at": "2026-12-25T00:00:00+01:00",
+      "source": "hellowork",
+      "score": 16.5,
+      "created_at": "2026-12-25T16:43:55.104261+00:00"
+    },
+    {
+      "url_hash": "2529f85804e7ddc51ba21b73dc0ce3a5277b7855",
+      "title": "Développeur Python Backend Senior - IA générative et agentique H/F",
+      "company": "Ingeniance",
+      "location": "75 - Paris 1er Arrondissement · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86798730.html",
+      "posted_at": "2026-12-25T00:00:00+01:00",
+      "source": "hellowork",
+      "score": 14.5,
+      "created_at": "2026-12-25T16:43:55.104271+00:00"
+    },
+    {
+      "url_hash": "89ca95fb06db94d7746c6b9934dd423d8c2ed3fa",
+      "title": "Tech Lead Full Stack Python (9 ans et plus)",
+      "company": "Digistrat consulting",
+      "location": "Paris, Île-de-France · Freelance / CDI · 45k-75k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/tech-lead-full-stack-python-9-ans-et-plus",
+      "posted_at": "2026-12-24T23:45:53+00:00",
+      "source": "freework",
+      "score": 14.5,
+      "created_at": "2026-12-25T16:43:55.104276+00:00"
+    },
+    {
+      "url_hash": "499362af559a50a040b827ffc3d94429c21682ba",
+      "title": "Développeur IA Python / Support fonctionnel H/F",
+      "company": "Ingeniance",
+      "location": "75 - Paris 1er Arrondissement · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86798649.html",
+      "posted_at": "2026-12-25T00:00:00+01:00",
+      "source": "hellowork",
+      "score": 14.0,
+      "created_at": "2026-12-25T16:43:55.104281+00:00"
+    },
+    {
+      "url_hash": "0ca7f6e0d13bfc2fbc5e42146ba7551735d763b9",
+      "title": "Dev Python Backend - CIB (6 ans et plus)",
+      "company": "Digistrat consulting",
+      "location": "Paris, Île-de-France · Freelance / CDI · 40k-75k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/dev-python-backend-cib-6-ans-et-plus-5",
+      "posted_at": "2026-12-24T23:45:53+00:00",
+      "source": "freework",
+      "score": 11.5,
+      "created_at": "2026-12-25T16:43:55.104285+00:00"
+    },
+    {
+      "url_hash": "4d33ecfa0484e42934bb71ce4af2cca54623792a",
+      "title": "Principal Machine Learning Engineer - Clinical AI teams (x/f/m)",
+      "company": "Doctolib",
+      "location": "Levallois-Perret · CDI · Télétravail partiel",
+      "url": "https://www.welcometothejungle.com/fr/companies/doctolib/jobs/principal-machine-learning-engineer-clinical-ai-teams-x-f-m_levallois-perret_s2sogbg7",
+      "posted_at": "2026-12-25T00:04:13+00:00",
+      "source": "wttj",
+      "score": 9.0,
+      "created_at": "2026-12-25T16:43:55.104289+00:00"
+    },
+    {
+      "url_hash": "6b37b699279083e6a732c95b9ec131830163bd5a",
+      "title": "Machine Learning Engineer",
+      "company": "Modjo",
+      "location": "Paris · CDI · Télétravail partiel",
+      "url": "https://www.welcometothejungle.com/fr/companies/modjo/jobs/machine-learning-engineer_paris_MODJO_1zQ6rpw",
+      "posted_at": "2026-12-25T00:00:05+00:00",
+      "source": "wttj",
+      "score": 8.5,
+      "created_at": "2026-12-25T16:43:55.104293+00:00"
+    },
+    {
+      "url_hash": "3808b8b28c2c0a5c567fb5dd50bb36a7183fdb69",
+      "title": "Software Engineer Python - Trading OTC - F/H",
+      "company": "INGENIANCE",
+      "location": "Paris · CDI / Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/software-engineer-python-trading-otc-f-h",
+      "posted_at": "2026-12-24T23:45:53+00:00",
+      "source": "freework",
+      "score": 8.5,
+      "created_at": "2026-12-25T16:43:55.104297+00:00"
+    },
+    {
+      "url_hash": "898710c0d7d666ad1d7c684cdd849bf2cba4cfde",
+      "title": "Développeur Full Stack Angular / Python - Plateforme de données Crédit",
+      "company": "VISIAN",
+      "location": "Paris, Île-de-France · Freelance / CDI",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/developpeur-full-stack-angular-python-plateforme-de-donnees-credit",
+      "posted_at": "2026-12-24T23:45:53+00:00",
+      "source": "freework",
+      "score": 8.5,
+      "created_at": "2026-12-25T16:43:55.104301+00:00"
+    },
+    {
+      "url_hash": "a7faeb7b9415cfc6cd0f2cb8c0963723fd42675e",
+      "title": "Ingénieur réseau / Ingénieur Netdevops/développeur Python/DevOps",
+      "company": "SKYLLIT",
+      "location": "Île-de-France · Freelance / CDI",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/ingenieur-reseau-ingenieur-netdevops-developpeur-python-devops",
+      "posted_at": "2026-12-24T23:45:53+00:00",
+      "source": "freework",
+      "score": 8.5,
+      "created_at": "2026-12-25T16:43:55.104305+00:00"
+    },
+    {
+      "url_hash": "fba370dc7287d3aa252d5837bd520a6b7dd1cb31",
+      "title": "Ingénieur Développement Logiciel C++ - Qt & Python H/F",
+      "company": "Kaizen Solutions",
+      "location": "Île-de-France · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85778892.html",
+      "posted_at": "2026-12-25T00:00:00+01:00",
+      "source": "hellowork",
+      "score": 6.5,
+      "created_at": "2026-12-25T16:43:55.104310+00:00"
+    },
+    {
+      "url_hash": "20e8f9dfcdc0813c1e8f35be9d00bd4c7616084a",
+      "title": "Développeur Python-Linux-SQL",
+      "company": "Digistrat consulting",
+      "location": "Paris · Freelance / CDI · 38k-60k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-base-de-donnees-sql-pl-sql-oracle/developpeur-python-linux-sql-48",
+      "posted_at": "2026-12-24T23:45:53+00:00",
+      "source": "freework",
+      "score": 6.5,
+      "created_at": "2026-12-25T16:43:55.104315+00:00"
+    },
+    {
+      "url_hash": "429275c6a816aca5abdaa3b5ad1e492446f9e458",
+      "title": "Commando-Ingénieur financier Produits structurés / Python",
+      "company": "Digistrat consulting",
+      "location": "Paris · Freelance / CDI · 40k-60k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/commando-ingenieur-financier-produits-structures-python-199",
+      "posted_at": "2026-12-24T23:45:53+00:00",
+      "source": "freework",
+      "score": 4.5,
+      "created_at": "2026-12-25T16:43:55.104319+00:00"
+    },
+    {
+      "url_hash": "ae9fafed14bd57956a84943095ea1728e09e08a2",
+      "title": "Intégrateur Systèmes & Logiciels H/F",
+      "company": "Randstad Digital",
+      "location": "92 - Issy-les-Moulineaux · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86788330.html",
+      "posted_at": "2026-12-25T00:00:00+01:00",
+      "source": "hellowork",
+      "score": 4.0,
+      "created_at": "2026-12-25T16:43:55.104324+00:00"
     }
   ]
 }
