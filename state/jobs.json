@@ -1242,6 +1242,72 @@
       "source": "hellowork",
       "score": 10.5,
       "created_at": "2026-12-27T16:26:20.783160+00:00"
+    },
+    {
+      "url_hash": "05a00ace5f03d4e2a1772afed35da72a25e57bfa",
+      "title": "Développeur Full Stack Angular / Python - IA augmentée - F/H",
+      "company": "INGENIANCE",
+      "location": "Paris · CDI / Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/developpeur-full-stack-angular-python-ia-augmentee-f-h",
+      "posted_at": "2026-12-28T16:22:11+00:00",
+      "source": "freework",
+      "score": 14.0,
+      "created_at": "2026-12-28T20:14:02.257688+00:00"
+    },
+    {
+      "url_hash": "07f09dc996907655d43a96da7c4e40e38f3102f4",
+      "title": "Senior AI Engineer / Palantir Foundry & AIP F/H",
+      "company": "ALFENE",
+      "location": "75 - Paris 1er Arrondissement · CDI",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180055654W",
+      "posted_at": "2026-12-28T00:00:00+01:00",
+      "source": "apec",
+      "score": 10.5,
+      "created_at": "2026-12-28T20:14:02.257703+00:00"
+    },
+    {
+      "url_hash": "31e8b996f0ae4feb4079305975b18f385928c997",
+      "title": "Ingénieur Fullstack F/H",
+      "company": "PROTECTIC",
+      "location": "91 - Bièvres · CDI",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179973887W",
+      "posted_at": "2026-12-28T00:00:00+01:00",
+      "source": "apec",
+      "score": 7.0,
+      "created_at": "2026-12-28T20:14:02.257708+00:00"
+    },
+    {
+      "url_hash": "7e67b6523fc4e085bd3aa8ae5f84474da441ef5b",
+      "title": "Ingénieur développement logiciel - Simulation aéronautique H/F",
+      "company": "Douze dix recrutement",
+      "location": "92 - Hauts-de-Seine · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86785634.html",
+      "posted_at": "2026-12-28T00:00:00+01:00",
+      "source": "hellowork",
+      "score": 4.0,
+      "created_at": "2026-12-28T20:14:02.257712+00:00"
+    },
+    {
+      "url_hash": "a9aebc30fa59233bbf201c0fc5d07778eadd880a",
+      "title": "Ingénieur IVVQ logiciel (projet défense) F/H",
+      "company": "Médiane Système",
+      "location": "78 - Vélizy-Villacoublay · CDI",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180052659W",
+      "posted_at": "2026-12-28T00:00:00+01:00",
+      "source": "apec",
+      "score": 4.0,
+      "created_at": "2026-12-28T20:14:02.257716+00:00"
+    },
+    {
+      "url_hash": "764f89e06b8f6c5e9060bf11c869147db5afd1a9",
+      "title": "Ingénieur Intégration et Validation Logicielle IVL - Limours",
+      "company": "CELAD",
+      "location": "Limours, Île-de-France · Freelance / CDI",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-apres-vente/ingenieur-integration-et-validation-logicielle-ivl-limours",
+      "posted_at": "2026-12-28T10:20:48+00:00",
+      "source": "freework",
+      "score": 4.0,
+      "created_at": "2026-12-28T20:14:02.257720+00:00"
     }
   ]
 }
