@@ -1330,6 +1330,83 @@
       "source": "wttj",
       "score": 7.5,
       "created_at": "2026-12-29T00:26:40.705720+00:00"
+    },
+    {
+      "url_hash": "a4c9eb1d2c5907902b25a8f3db7771202c7ed52b",
+      "title": "Développeur Fullstack Python / FastAPI - IA (F/H)",
+      "company": "CELAD",
+      "location": "Paris, Île-de-France · CDI · 40k-45k €",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/developpeur-fullstack-python-fastapi-ia-f-h",
+      "posted_at": "2026-12-29T13:24:18+00:00",
+      "source": "freework",
+      "score": 14.5,
+      "created_at": "2026-12-29T17:27:48.099600+00:00"
+    },
+    {
+      "url_hash": "8def16c074b26e9fa7fe11596c06cf020a5137f2",
+      "title": "Développeur Full Stack Angular / Python - IA augmentée H/F",
+      "company": "Ingeniance",
+      "location": "75 - Paris 1er Arrondissement · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86843084.html",
+      "posted_at": "2026-12-29T00:00:00+01:00",
+      "source": "hellowork",
+      "score": 14.0,
+      "created_at": "2026-12-29T17:27:48.099615+00:00"
+    },
+    {
+      "url_hash": "21e684c60af86661718c2c2da192c22bcc84dbab",
+      "title": "AI Engineer Senior – Agents IA & Google Cloud (H/F)",
+      "company": "IDEMYS",
+      "location": "La Défense, Île-de-France · Freelance",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-devops-cloud/ai-engineer-senior-agents-ia-google-cloud-h-f",
+      "posted_at": "2026-12-29T15:34:13+00:00",
+      "source": "freework",
+      "score": 10.0,
+      "created_at": "2026-12-29T17:27:48.099622+00:00"
+    },
+    {
+      "url_hash": "036c4ac1d1dce828eb89f053d3f9364bc8ea1c4c",
+      "title": "Lead Développer (Full stack - Python/JS/Vue.js ) F/H",
+      "company": "Sipartech",
+      "location": "92 - Boulogne-Billancourt · CDI",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180066033W",
+      "posted_at": "2026-12-29T00:00:00+01:00",
+      "source": "apec",
+      "score": 9.5,
+      "created_at": "2026-12-29T17:27:48.099628+00:00"
+    },
+    {
+      "url_hash": "1f9706353ff28f8b3b38f2adf2da4df2ab61e477",
+      "title": "Développeur Python / Java - ePlateforme F/H",
+      "company": "MATEN",
+      "location": "75 - Paris 1er Arrondissement · CDI",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180065124W",
+      "posted_at": "2026-12-29T00:00:00+01:00",
+      "source": "apec",
+      "score": 8.5,
+      "created_at": "2026-12-29T17:27:48.099633+00:00"
+    },
+    {
+      "url_hash": "f8a7253f1317e48b4f6d4795df6c4c78142d035f",
+      "title": "Développeur logiciel banc de test en Python H/F",
+      "company": "PROTECTIC",
+      "location": "91 - Bièvres · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86785421.html",
+      "posted_at": "2026-12-29T00:00:00+01:00",
+      "source": "hellowork",
+      "score": 6.5,
+      "created_at": "2026-12-29T17:27:48.099638+00:00"
+    },
+    {
+      "url_hash": "caac1588ee2f5073c06877d1514e46839c7b4973",
+      "title": "Ingénieur Validation Logiciel H/F",
+      "company": "PROTECTIC",
+      "location": "91 - Massy · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86785434.html",
+      "posted_at": "2026-12-29T00:00:00+01:00",
+      "source": "hellowork",
+      "score": 4.0,
+      "created_at": "2026-12-29T17:27:48.099643+00:00"
     }
   ]
 }
