@@ -1308,6 +1308,28 @@
       "source": "freework",
       "score": 4.0,
       "created_at": "2026-12-28T20:14:02.257720+00:00"
+    },
+    {
+      "url_hash": "bb5084644757db8bd0f96a4fb5010defab1828af",
+      "title": "Senior AI Engineer - AI Tech Lead",
+      "company": "Mendo",
+      "location": "Paris · CDI · Télétravail partiel",
+      "url": "https://www.welcometothejungle.com/fr/companies/mendo-1/jobs/senior-ai-engineer-ai-tech-lead_paris",
+      "posted_at": "2026-12-29T00:03:02+00:00",
+      "source": "wttj",
+      "score": 8.5,
+      "created_at": "2026-12-29T00:26:40.705710+00:00"
+    },
+    {
+      "url_hash": "ebdcf7c63b15f2b82b21806f56e67e3cb485fd03",
+      "title": "Machine Learning and Software Engineer - Tech Lead F/H",
+      "company": "Groupe Covéa (MAAF, MMA, GMF)",
+      "location": "Paris · CDI",
+      "url": "https://www.welcometothejungle.com/fr/companies/groupe-covea/jobs/machine-learning-and-software-engineer-tech-lead-f-h_paris",
+      "posted_at": "2026-12-29T00:04:11+00:00",
+      "source": "wttj",
+      "score": 7.5,
+      "created_at": "2026-12-29T00:26:40.705720+00:00"
     }
   ]
 }
