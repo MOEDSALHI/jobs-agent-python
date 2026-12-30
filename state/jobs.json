@@ -1407,6 +1407,105 @@
       "source": "hellowork",
       "score": 4.0,
       "created_at": "2026-12-29T17:27:48.099643+00:00"
+    },
+    {
+      "url_hash": "7617b21e4dfea91cfc55c077483ffbd204d467b9",
+      "title": "Développeur Fullstack Python / FastAPI - IA H/F",
+      "company": "CELAD",
+      "location": "75 - Paris 1er Arrondissement · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86864013.html",
+      "posted_at": "2026-12-30T00:00:00+01:00",
+      "source": "hellowork",
+      "score": 14.5,
+      "created_at": "2026-12-30T20:40:02.770151+00:00"
+    },
+    {
+      "url_hash": "af87e68a5d296f1da027529172382af3d94b635c",
+      "title": "Développeur Fullstack Python / FastAPI - IA (F/H) - CDI F/H",
+      "company": "Collective",
+      "location": "75 - Paris 4e Arrondissement · CDI",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180069825W",
+      "posted_at": "2026-12-30T00:00:00+01:00",
+      "source": "apec",
+      "score": 14.5,
+      "created_at": "2026-12-30T20:40:02.770161+00:00"
+    },
+    {
+      "url_hash": "409206360f0b523f06d1e8281e1c64b62dd48335",
+      "title": "Ingénieur Développeur IA Senior - Llm & Évaluation K143 H/F",
+      "company": "Kaiman Services",
+      "location": "Île-de-France · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85933451.html",
+      "posted_at": "2026-12-30T00:00:00+01:00",
+      "source": "hellowork",
+      "score": 12.0,
+      "created_at": "2026-12-30T20:40:02.770166+00:00"
+    },
+    {
+      "url_hash": "de807c9233dea1a1efb7d73817e4f9ce43a065eb",
+      "title": "Tech Lead Data & GenAI F/H",
+      "company": "OREL SERVICES FRANCE",
+      "location": "75 - Paris 1er Arrondissement · CDI",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180069003W",
+      "posted_at": "2026-12-30T00:00:00+01:00",
+      "source": "apec",
+      "score": 11.5,
+      "created_at": "2026-12-30T20:40:02.770171+00:00"
+    },
+    {
+      "url_hash": "08cf31b1e5f1f05c95a2b00fcba0cec9cb26af77",
+      "title": "Consultant AI Engineer, IA générative, LLM et MLOps F/H",
+      "company": "MIDOPS TECHNOLOGIE",
+      "location": "75 - Paris 10e Arrondissement · CDI",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179822448W",
+      "posted_at": "2026-12-30T00:00:00+01:00",
+      "source": "apec",
+      "score": 10.5,
+      "created_at": "2026-12-30T20:40:02.770175+00:00"
+    },
+    {
+      "url_hash": "d2e61be7849ba51051d98df6c89a34732761d0d5",
+      "title": "Consultant AI Engineer, IA générative, LLM et MLOps F/H",
+      "company": "EASYTOWORK - LE PORTAGE SALARIAL FACILE",
+      "location": "75 - Paris 10e Arrondissement · CDI",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179821500W",
+      "posted_at": "2026-12-30T00:00:00+01:00",
+      "source": "apec",
+      "score": 10.5,
+      "created_at": "2026-12-30T20:40:02.770179+00:00"
+    },
+    {
+      "url_hash": "5e38d763118ff43db36108335a2584c5e4854d61",
+      "title": "Consultant AI Engineer, IA générative, LLM et MLOps F/H",
+      "company": "PEOPLE & SKILLS",
+      "location": "75 - Paris 10e Arrondissement · CDI",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179830349W",
+      "posted_at": "2026-12-30T00:00:00+01:00",
+      "source": "apec",
+      "score": 10.5,
+      "created_at": "2026-12-30T20:40:02.770184+00:00"
+    },
+    {
+      "url_hash": "233821648040ffc3fb779c56aaf3e97067b7138d",
+      "title": "Lead Développeur Full stack Ruby-on-Rails / React F/H",
+      "company": "Sipartech",
+      "location": "92 - Boulogne-Billancourt · CDI",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179903999W",
+      "posted_at": "2026-12-30T00:00:00+01:00",
+      "source": "apec",
+      "score": 9.0,
+      "created_at": "2026-12-30T20:40:02.770188+00:00"
+    },
+    {
+      "url_hash": "07bf4ad27ad5fa55c300eabbe73ff43a36da9ec5",
+      "title": "Data Engineer Senior - Azure / Python / PySpark / Databricks F/H",
+      "company": "OREL SERVICES FRANCE",
+      "location": "75 - Paris 1er Arrondissement · CDI",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180068811W",
+      "posted_at": "2026-12-30T00:00:00+01:00",
+      "source": "apec",
+      "score": 6.5,
+      "created_at": "2026-12-30T20:40:02.770197+00:00"
     }
   ]
 }
