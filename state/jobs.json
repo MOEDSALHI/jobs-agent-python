@@ -1506,6 +1506,28 @@
       "source": "apec",
       "score": 6.5,
       "created_at": "2026-12-30T20:40:02.770197+00:00"
+    },
+    {
+      "url_hash": "9783d5f5b3da434df504399201860e8a6b1f145f",
+      "title": "Tech Lead AI H/F",
+      "company": "DFM",
+      "location": "92 - Levallois-Perret · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86908278.html",
+      "posted_at": "2026-12-31T00:00:00+01:00",
+      "source": "hellowork",
+      "score": 11.5,
+      "created_at": "2026-12-31T17:25:46.680711+00:00"
+    },
+    {
+      "url_hash": "c316087df78aeb7173d7e1eeb976ae37c6ce337c",
+      "title": "Expert.e Qualité logiciel et performance applicative H/F",
+      "company": "GRDF",
+      "location": "93 - Saint-Denis · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/84567472.html",
+      "posted_at": "2026-12-31T00:00:00+01:00",
+      "source": "hellowork",
+      "score": 5.0,
+      "created_at": "2026-12-31T17:25:46.680722+00:00"
     }
   ]
 }
