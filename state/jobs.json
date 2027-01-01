@@ -1528,6 +1528,50 @@
       "source": "hellowork",
       "score": 5.0,
       "created_at": "2026-12-31T17:25:46.680722+00:00"
+    },
+    {
+      "url_hash": "949ca515d8624a04109127f9aa6a732efca4878b",
+      "title": "Tech Lead Sénior IA Générative Agents Conversationnels H/F",
+      "company": "Malakoff Humanis",
+      "location": "75 - Paris 9e Arrondissement · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85936850.html",
+      "posted_at": "2027-01-01T00:00:00+01:00",
+      "source": "hellowork",
+      "score": 11.5,
+      "created_at": "2027-01-01T17:38:47.322976+00:00"
+    },
+    {
+      "url_hash": "7bc3980ce87266eed5601fd947eeef4f3fd3c07e",
+      "title": "Tech Lead Dataiku H/F",
+      "company": "SIBYLONE",
+      "location": "75 - Paris 1er Arrondissement · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/81946084.html",
+      "posted_at": "2027-01-01T00:00:00+01:00",
+      "source": "hellowork",
+      "score": 6.0,
+      "created_at": "2027-01-01T17:38:47.322989+00:00"
+    },
+    {
+      "url_hash": "29fe925437c75bbc1faf150a98f7a4e4349bc72c",
+      "title": "Staff Software Engineer, AI – Post-Training, Inference & Full-Stack (Model Efficiency, XTM One)",
+      "company": "Filigran",
+      "location": "Paris · CDI",
+      "url": "https://www.welcometothejungle.com/fr/companies/filigran/jobs/staff-software-engineer-ai-post-training-inference-full-stack-model-efficiency-xtm-one_paris_fmheym6w",
+      "posted_at": "2027-01-01T00:01:47+00:00",
+      "source": "wttj",
+      "score": 5.5,
+      "created_at": "2027-01-01T17:38:47.322993+00:00"
+    },
+    {
+      "url_hash": "5a77cc9cf09158c364853b986516bfebcab5cd08",
+      "title": "Intégrateur Logiciel H/F",
+      "company": "MBDA",
+      "location": "92 - Plessis-Robinson · CDI",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86934789.html",
+      "posted_at": "2027-01-01T00:00:00+01:00",
+      "source": "hellowork",
+      "score": 4.0,
+      "created_at": "2027-01-01T17:38:47.322998+00:00"
     }
   ]
 }
